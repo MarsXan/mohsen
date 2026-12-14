@@ -166,7 +166,7 @@ export function createScreens(fonts: Fonts) {
   type Tok = [string, "k" | "t" | "s" | "n" | "p"]
   const TOKEN_COLOR = { k: "#ff7ab2", t: "#6bdfff", s: "#ffa657", n: "#d9c97c", p: "#e6e9f5" }
   const SWIFT: Tok[][] = [
-    [["struct ", "k"], ["Mohsen", "t"], [": ", "p"], ["MobileDeveloper", "t"], [" {", "p"]],
+    [["struct ", "k"], ["Mohsen", "t"], [": ", "p"], ["SoftwareEngineer", "t"], [" {", "p"]],
     [["  let ", "k"], ["years = ", "p"], ["10", "n"]],
     [["  let ", "k"], ["ships = [.iOS, .android]", "p"]],
     [["  let ", "k"], ["ui = [", "p"], ['"SwiftUI"', "s"], [", ", "p"], ['"Compose"', "s"], ["]", "p"]],
@@ -178,7 +178,7 @@ export function createScreens(fonts: Fonts) {
     [["}", "p"]],
   ]
   const KOTLIN: Tok[][] = [
-    [["class ", "k"], ["Mohsen", "t"], [" : ", "p"], ["MobileDeveloper", "t"], [" {", "p"]],
+    [["class ", "k"], ["Mohsen", "t"], [" : ", "p"], ["SoftwareEngineer", "t"], [" {", "p"]],
     [["  val ", "k"], ["years = ", "p"], ["10", "n"]],
     [["  val ", "k"], ["ships = listOf(iOS, Android)", "p"]],
     [["  val ", "k"], ["ui = ", "p"], ['"Compose + SwiftUI"', "s"]],
@@ -202,8 +202,8 @@ export function createScreens(fonts: Fonts) {
 
     text(c, "Hello, I'm", 48, 162, font(500, 30), "rgba(255,255,255,.72)")
     text(c, "Mohsen", 44, 250, font(800, 92, "display"), linear(c, 44, 0, 420, 0, ["#7fb2ff", "#49e3a4"]))
-    text(c, profile.title, 48, 306, font(600, 31), "rgba(255,255,255,.94)")
-    text(c, "iOS · Android · AI", 48, 344, font(500, 23, "mono"), "rgba(255,255,255,.62)")
+    text(c, profile.shortTitle, 48, 306, font(600, 31), "rgba(255,255,255,.94)")
+    text(c, "AI · Backend · Web · Mobile", 48, 344, font(500, 23, "mono"), "rgba(255,255,255,.62)")
 
     const stats: [string, string][] = [
       ["10+", "years"],
@@ -273,9 +273,9 @@ export function createScreens(fonts: Fonts) {
       ["iOS", "#0a84ff", "Swift · SwiftUI · UIKit · ARKit"],
       ["Android", "#3ddc84", "Kotlin · Jetpack Compose · Jetpack"],
       ["Flutter", "#54c5f8", "Dart · RxDart"],
-      ["AI", "#ec4899", "LLMs · Claude Code · Agentic coding"],
+      ["AI", "#ec4899", "LLMs · Vision · Agents · Evals"],
       ["Architecture", "#7f52ff", "Clean Architecture · MVVM · MVI"],
-      ["Backend", "#ffa000", "Node.js · NestJS · Firebase · GCP"],
+      ["Backend", "#ffa000", "NestJS · PostgreSQL · Redis · GCP"],
     ]
     rows.forEach(([name, color, items], i) => {
       const y = 270 + i * 136
@@ -321,7 +321,7 @@ export function createScreens(fonts: Fonts) {
     dot(c, W / 2, 296, 50, "rgba(255,255,255,.96)")
     c.restore()
     text(c, profile.name, W / 2, 374, font(700, 48, "display"), "#fff", "center")
-    text(c, profile.title, W / 2, 416, font(500, 26), "rgba(255,255,255,.72)", "center")
+    text(c, profile.shortTitle, W / 2, 416, font(500, 26), "rgba(255,255,255,.72)", "center")
     box(c, W / 2 - 132, 440, 264, 52, 26, "rgba(255,255,255,.09)")
     dot(c, W / 2 - 102, 466, 7, GREEN)
     text(c, profile.availability, W / 2 + 12, 474, font(600, 22), "#fff", "center")
@@ -389,7 +389,7 @@ export function createScreens(fonts: Fonts) {
     text(c, "MM", W / 2, 458, font(800, 78, "display"), "#fff", "center")
 
     text(c, "Mohsen Mokhtari", W / 2, 652, font(700, 52, "display"), "#fff", "center")
-    text(c, profile.title, W / 2, 700, font(500, 26), "rgba(255,255,255,.72)", "center")
+    text(c, profile.shortTitle, W / 2, 700, font(500, 26), "rgba(255,255,255,.72)", "center")
     box(c, W / 2 - 132, 736, 264, 54, 27, "rgba(255,255,255,.09)")
     dot(c, W / 2 - 102, 763, 7, GREEN)
     text(c, "Open to remote", W / 2 + 12, 771, font(600, 22), "#fff", "center")

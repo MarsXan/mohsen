@@ -1,8 +1,25 @@
-import { ArrowUpRight, CandlestickChart, CloudFog, HeartHandshake, Package, ShieldCheck, Spade, Timer } from "lucide-react"
+import {
+  Anchor,
+  ArrowUpRight,
+  Bot,
+  CandlestickChart,
+  CloudFog,
+  Dumbbell,
+  HeartHandshake,
+  Package,
+  ShieldCheck,
+  Spade,
+  Sparkles,
+  Timer,
+} from "lucide-react"
 import { projects } from "@/lib/resume"
 
 const icons = {
+  sparkles: Sparkles,
   spade: Spade,
+  dumbbell: Dumbbell,
+  anchor: Anchor,
+  bot: Bot,
   heart: HeartHandshake,
   chart: CandlestickChart,
   package: Package,
@@ -20,7 +37,7 @@ export default function Projects() {
             <p className="eyebrow text-ios">Personal projects</p>
             <h2 className="mt-4 font-display text-4xl font-bold leading-[1.05] tracking-tight md:text-6xl">Built on my own time.</h2>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-ink/70 md:text-lg">
-              Side projects across mobile, backend, and research, including an app for sending parcels by drone.
+              Live AI products, multiplayer games, and tools for coding agents, plus earlier work such as an app for sending parcels by drone.
             </p>
           </header>
           <div data-anchor className="h-56 lg:h-80" />

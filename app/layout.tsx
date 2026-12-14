@@ -8,9 +8,9 @@ const display = Sora({ subsets: ["latin"], variable: "--font-display", display: 
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" })
 
 export const metadata: Metadata = {
-  title: "Mohsen Mokhtari - Mobile Developer",
+  title: "Mohsen Mokhtari - Senior Software Engineer & Technical Lead",
   description:
-    "Portfolio of Mohsen Mokhtari, a mobile developer with 10+ years building iOS and Android applications, with hands-on AI and LLM experience.",
+    "Portfolio of Mohsen Mokhtari, a senior software engineer and technical lead with 10+ years building products across backend, web, and mobile, now focused on applied AI.",
   generator: "Mohsen Mokhtari",
 }
 

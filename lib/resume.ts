@@ -4,9 +4,12 @@ export const profile = {
   name: "Mohsen Mokhtari",
   firstName: "Mohsen",
   lastName: "Mokhtari",
-  title: "Mobile Developer",
-  platforms: ["iOS", "Android", "Flutter", "AI & LLMs"],
-  tagline: "I build iOS and Android apps, lead the teams that ship them, and work hands-on with AI and LLMs.",
+  title: "Senior Software Engineer & Technical Lead",
+  // Fits the phone screens, where the full title would run off the edge.
+  shortTitle: "Software Engineer & Tech Lead",
+  platforms: ["Applied AI", "Backend", "Web", "iOS", "Android", "Flutter"],
+  tagline:
+    "I take products from an unclear requirement to a working release, across backend, web, mobile, and infrastructure. My current focus is applied AI.",
   location: "Tehran, Iran",
   availability: "Open to remote",
   email: "m.balestani@gmail.com",
@@ -20,16 +23,16 @@ export const profile = {
 }
 
 export const about = {
-  heading: "Native on both platforms. Comfortable across the stack.",
+  heading: "From an unclear requirement to a working release.",
   paragraphs: [
-    "I'm a mobile developer with 10+ years building Android and iOS applications and 5+ years leading cross-functional teams for companies in Australia, Italy, and Iran.",
-    "I have deep native experience in Swift/SwiftUI and Kotlin/Jetpack Compose. I'm comfortable owning the full stack when needed, with Node.js/NestJS backends on Google Cloud and Firebase behind products serving 2,000,000+ users.",
-    "I also have extensive hands-on experience with AI, working with LLMs and agentic coding tools such as Claude Code.",
-    "I'm known for clean, testable architecture (Clean Architecture, MVVM, MVI), CI/CD automation, and mentoring developers in fast-paced agile environments.",
+    "I'm a senior engineer and technical lead with 10+ years building products for companies in Australia, Italy, and Iran, including 5+ years leading cross-functional teams.",
+    "I work across the whole stack: TypeScript and NestJS backends, web apps, native iOS and Android, and the servers they run on, including a platform that grew to 2,000,000+ users.",
+    "My current focus is applied AI, with generative image pipelines and AI agents running in production.",
+    "I'm known for clean, testable architecture, mentoring developers, and owning products well past launch.",
   ],
 
   stats: [
-    { value: "10+", label: "years building apps" },
+    { value: "10+", label: "years building products" },
     { value: "5+", label: "years leading teams" },
     { value: "2M+", label: "users served" },
     { value: "3", label: "countries: Australia, Italy, Iran" },
@@ -67,9 +70,27 @@ export const skillLayers: SkillLayer[] = [
   {
     part: "board",
     partLabel: "Logic board",
-    title: "AI & LLMs",
-    blurb: "The chip that does the thinking. Extensive hands-on work with LLMs and agentic coding tools.",
-    groups: [{ items: ["Claude Code", "LLMs", "AI-assisted development", "Agentic coding"] }],
+    title: "Applied AI",
+    blurb: "The chip that does the thinking. LLM, vision, and image models, with the checks that keep them reliable.",
+    groups: [
+      {
+        items: [
+          "Gemini",
+          "Claude",
+          "OpenRouter",
+          "fal.ai",
+          "Prompt design",
+          "Structured outputs",
+          "Guardrails",
+          "Evaluation harnesses",
+          "Model fallback",
+          "Cost and latency tuning",
+          "ONNX",
+          "MediaPipe",
+          "Claude Code agent tooling",
+        ],
+      },
+    ],
   },
   {
     part: "frame",
@@ -85,6 +106,7 @@ export const skillLayers: SkillLayer[] = [
           "VIPER",
           "Coordinator pattern",
           "Modular design",
+          "Event-driven design",
           "Microservices",
         ],
       },
@@ -93,14 +115,21 @@ export const skillLayers: SkillLayer[] = [
   {
     part: "glass",
     partLabel: "Cover glass",
-    title: "Engineering Practices",
+    title: "Engineering & Operations",
     blurb: "What protects the product, release after release.",
     groups: [
       {
         items: [
           "CI/CD",
-          "Jenkins",
+          "GitHub Actions",
           "GitLab CI",
+          "Jenkins",
+          "Docker",
+          "Linux servers",
+          "Cloudflare Workers",
+          "Prometheus",
+          "Grafana",
+          "Load testing",
           "Automated testing",
           "Git",
           "Code review",
@@ -114,13 +143,14 @@ export const skillLayers: SkillLayer[] = [
     part: "battery",
     partLabel: "Battery",
     title: "Full Stack",
-    blurb: "What powers the apps, when the product needs more than the client.",
+    blurb: "What powers the product behind the screen.",
     groups: [
       {
-        name: "Backend & Cloud",
+        name: "Backend & Data",
         items: [
           "Node.js",
           "NestJS",
+          "Python",
           "REST APIs",
           "WebSockets",
           "Firebase",
@@ -128,11 +158,13 @@ export const skillLayers: SkillLayer[] = [
           "Firestore",
           "Cloud Functions",
           "Cloud Storage",
+          "PostgreSQL",
           "Redis",
-          "SQL & NoSQL",
+          "BullMQ",
+          "ClickHouse",
         ],
       },
-      { name: "Web", items: ["Angular", "TypeScript", "RxJS", "HTML5 / CSS3", "PWA", "Responsive UI"] },
+      { name: "Web", items: ["Angular", "React", "TypeScript", "RxJS", "HTML5 / CSS3", "PWA", "Responsive UI"] },
     ],
   },
   {
@@ -193,6 +225,7 @@ export const jobs: Job[] = [
     tiles: ["ios", "swift", "swiftui"],
     description: [
       "Build and maintain iOS applications in Swift and SwiftUI for large-scale client products, including Blossom Bank (Australia), American Express, chat applications, and mobile games.",
+      "Reorganized a client banking app around business domains, moving business rules out of the screens into separate, testable use cases.",
       "Implement real-time communication features and secure payment integrations in close collaboration with cross-functional teams.",
       "Introduced the Coordinator pattern to restructure app navigation, improving modularity, scalability, and testability.",
       "Own the CI/CD pipelines for automated testing, static code analysis, and deployment, cutting release turnaround and manual errors.",
@@ -292,18 +325,49 @@ export interface Project {
   title: string
   description: string
   technologies: string[]
-  icon: "spade" | "heart" | "chart" | "package" | "timer" | "cloud" | "shield"
+  icon: "sparkles" | "spade" | "dumbbell" | "anchor" | "bot" | "heart" | "chart" | "package" | "timer" | "cloud" | "shield"
   link?: { href: string; label: string }
 }
 
 export const projects: Project[] = [
   {
+    title: "Ayne",
+    description:
+      "AI beauty app that turns one selfie into a new hairstyle, makeup look, or nail design, and scores skin condition with a vision model. A two-person product: I own the backend, AI pipeline, admin console, and infrastructure.",
+    technologies: ["Generative AI", "Vision models", "NestJS", "PostgreSQL", "Redis", "ONNX"],
+    icon: "sparkles",
+    link: { href: "https://ayne-app.ir/download", label: "Get Ayne" },
+  },
+  {
     title: "FunCards",
     description:
-      "Online card-game platform, starting with Hokm Master: live Persian Hokm with real players, private rooms, weekly tournaments and seasonal leaderboards. Plays on Android, iPhone and in the browser.",
-    technologies: ["Android", "iOS", "Web", "Real-time multiplayer"],
+      "Three live multiplayer card games: Hokm, Shelem, and Chaharbarg, on Android, iPhone and in the browser. Claude-based agents judge player reports, draft support replies, and watch purchases, with risky actions held for a person.",
+    technologies: ["Flutter", "NestJS", "React", "AI agents", "Real-time multiplayer"],
     icon: "spade",
     link: { href: "https://funcards.fun/en/", label: "Visit funcards.fun" },
+  },
+  {
+    title: "AI Training Coach",
+    description:
+      "Workout app, in development, that reads a photo of a written program into a structured plan and answers training questions from the athlete's own anonymized numbers, with refusals, usage limits, and evaluation harnesses.",
+    technologies: ["Gemini", "OpenRouter", "NestJS", "Flutter"],
+    icon: "dumbbell",
+  },
+  {
+    title: "Keel",
+    description:
+      "Claude Code plugin that holds coding agents to approved plans, protected tests, and human-approved commits. In its first pressure tests, agents kept the rules in 5 of 5 cases with Keel and 0 of 5 without it.",
+    technologies: ["Claude Code", "Node.js", "Agent guardrails"],
+    icon: "anchor",
+    link: { href: "https://github.com/MarsXan/keel", label: "Keel on GitHub" },
+  },
+  {
+    title: "AgentBoard",
+    description:
+      "Native macOS app for running a team of coding agents side by side, with editable build, review, and approval workflows and daily spending limits.",
+    technologies: ["macOS", "Swift", "Claude Code", "Workflows"],
+    icon: "bot",
+    link: { href: "https://github.com/MarsXan/agent_board", label: "AgentBoard on GitHub" },
   },
   {
     title: "Yass",
